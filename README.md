@@ -14,7 +14,7 @@ from product discovery to a persistent cart and demo checkout.
 
 <!-- After deploying, replace PASTE_YOUR_VERCEL_LINK_HERE below with the real Vercel link. -->
 
-### [🌐 Live Demo](PASTE_YOUR_VERCEL_LINK_HERE) · [Features](#features) · [Engineering Decisions](#engineering-decisions) · [Run Locally](#getting-started)
+### [🌐 Live Demo](https://lume-bice-one.vercel.app) · [Features](#features) · [Engineering Decisions](#engineering-decisions) · [Run Locally](#getting-started)
 
 </div>
 
