@@ -1,26 +1,50 @@
 @import "tailwindcss";
+@source "..";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
 }
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+html {
+  scroll-behavior: smooth;
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f1ea;
+  color: #121210;
 }
+/* ==================== END: Light Mode Lock ==================== */
+/* ==================== START: Design Tokens ==================== */
+@theme inline {
+  --color-cream: #f4f1ea;
+  --color-ink: #121210;
+  --color-brand: #d7f651;
+  --color-muted: #6f6a61;
+  --color-line: #e3ddd2;
+  --color-sale: #e84a4a;
+  --font-display: var(--font-instrument);
+  --font-sans: var(--font-inter);
+}
+/* ==================== END: Design Tokens ==================== */
+
+/* ==================== START: Base Styles ==================== */
+body {
+  background: #f4f1ea;
+  color: #121210;
+  font-family: var(--font-inter), sans-serif;
+}
+
+/* সব section-এ একই বাম-ডান margin রাখার জন্য common container */
+.container-lume {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+@media (min-width: 768px) {
+  .container-lume { padding-inline: 40px; }
+}
+@media (min-width: 1280px) {
+  .container-lume { padding-inline: 64px; }
+}
+/* ==================== END: Base Styles ==================== */
+/* ==================== START: Light Mode Lock ==================== */
+
